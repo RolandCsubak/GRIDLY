@@ -25,6 +25,49 @@ GRIDLY is a personal software project designed to bring project planning, task m
 | Personalisation | Light, dark and system themes, six colour palettes, custom accent and font options |
 | Data management | Local data persistence and JSON backup export and restore |
 
+## Application Screenshots
+
+The screenshots below have been edited to replace private project information with fictional sample data.
+
+### Dashboard & Projects
+
+<table>
+  <tr>
+    <td align="center"><b>Dashboard</b></td>
+    <td align="center"><b>Projects</b></td>
+  </tr>
+  <tr>
+    <td><img src="./screenshots/dashboard.png" width="100%"></td>
+    <td><img src="./screenshots/projects.png" width="100%"></td>
+  </tr>
+</table>
+
+### Task Management & Timeline
+
+<table>
+  <tr>
+    <td align="center"><b>Tasks</b></td>
+    <td align="center"><b>Timeline</b></td>
+  </tr>
+  <tr>
+    <td><img src="./screenshots/tasks.png" width="100%"></td>
+    <td><img src="./screenshots/timeline.png" width="100%"></td>
+  </tr>
+</table>
+
+### Calendar & Personalisation
+
+<table>
+  <tr>
+    <td align="center"><b>Calendar</b></td>
+    <td align="center"><b>Themes</b></td>
+  </tr>
+  <tr>
+    <td><img src="./screenshots/calendar.png" width="100%"></td>
+    <td><img src="./screenshots/themes.png" width="100%"></td>
+  </tr>
+</table>
+
 ## Technical design
 
 | Layer | Technology / approach |
